@@ -6,6 +6,8 @@
 
 Three original short stories told through scattered notes. Work out what happened when, then decide how you'd respond. Each order has one solution. Every reply is welcome.
 
+![「乾く前の手紙」のプレイ画面。左に手がかり、右に並べ替える4枚のメモ。](docs/screenshot.png)
+
 ## 遊び方 / Play
 
 1. 左のリボンの封筒アイコンを押すか、コマンドパレットで **Before the Ink Dries: Open story desk** を実行します。
