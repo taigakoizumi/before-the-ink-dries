@@ -1,0 +1,9 @@
+{
+  "name": "before-the-ink-dries",
+  "version": "1.0.2",
+  "private": true,
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node --test"
+  }
+}
