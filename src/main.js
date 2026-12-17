@@ -1,4 +1,4 @@
-const { ItemView, Notice, Plugin, getLanguage } = require("obsidian");
+import { ItemView, Notice, Plugin, getLanguage } from "obsidian";
 
 const VIEW_TYPE = "before-the-ink-dries-desk";
 const TEXT = {
@@ -431,7 +431,7 @@ class BeforeTheInkDries extends Plugin {
   }
 }
 
-module.exports = BeforeTheInkDries;
+export default BeforeTheInkDries;
 
 // Fictional episodes and their chronological constraints.
 const STORIES = [

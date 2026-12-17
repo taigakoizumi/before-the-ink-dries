@@ -1,9 +1,12 @@
-import { copyFileSync, readFileSync } from "node:fs";
+import { build } from "esbuild";
 
-copyFileSync("src/main.js", "main.js");
-
-const src = readFileSync("src/main.js");
-const out = readFileSync("main.js");
-if (!src.equals(out)) {
-  throw new Error("Built main.js does not match src/main.js");
-}
+await build({
+  entryPoints: ["src/main.js"],
+  bundle: true,
+  outfile: "main.js",
+  external: ["obsidian"],
+  platform: "browser",
+  format: "cjs",
+  target: "es2022",
+  legalComments: "none",
+});
